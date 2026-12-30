@@ -23,4 +23,4 @@ Anthropic Claude Certified (Architect Professional), PMP, CSPO, CSM, PRINCE2 Agi
 
 ## Contact
 
-[LinkedIn](https://www.linkedin.com/in/tarun-mazumdar-b486a04)
+[LinkedIn](https://www.linkedin.com/in/tarun-mazumdar-b486a04) | [Portfolio and resume](https://portfolio-opal-chi-0a0uy19atk.vercel.app)
