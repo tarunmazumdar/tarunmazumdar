@@ -19,7 +19,9 @@ RAG and AI evals: how to measure whether an AI answer is right, and what score i
 
 ## Certifications
 
-Anthropic Claude Certified (Architect Professional), PMP, CSPO, CSM, PRINCE2 Agile Practitioner, Certified Usability Analyst
+**Anthropic Claude Certified (4):** Architect Professional, Architect Foundations, Developer Foundations, Associate Foundations
+
+**Product and delivery:** PMP, CSPO, CSM, PRINCE2 Agile Practitioner, Certified Usability Analyst
 
 ## Contact
 
